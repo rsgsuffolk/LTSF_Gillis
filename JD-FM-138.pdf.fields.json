@@ -1,0 +1,42 @@
+[
+  {
+    "name": "form1[0].#pageSet[0].Page1[0].ResetButton1[0]",
+    "type": "PDFButton"
+  },
+  {
+    "name": "form1[0].#pageSet[0].Page1[0].PrintButton1[0]",
+    "type": "PDFButton"
+  },
+  {
+    "name": "form1[0].PAGE1[0].STATEMENT[0]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "form1[0].PAGE1[0].NAMEAPPLICANT[0]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "form1[0].PAGE1[0].NAMERESPONDENT[0]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "form1[0].PAGE1[0].DOCKETNO[0]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "form1[0].PAGE1[0].CUSTODY[0]",
+    "type": "PDFCheckBox"
+  },
+  {
+    "name": "form1[0].PAGE1[0].CUSTODY[1]",
+    "type": "PDFCheckBox"
+  },
+  {
+    "name": "form1[0].PAGE1[0].NAMESIGN[0]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "form1[0].PAGE1[0].DATESIGN[0]",
+    "type": "PDFTextField"
+  }
+]

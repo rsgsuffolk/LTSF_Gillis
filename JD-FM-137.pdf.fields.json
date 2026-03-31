@@ -1,0 +1,534 @@
+[
+  {
+    "name": "form1[0].#pageSet[0].Page1[0].ResetButton1[0]",
+    "type": "PDFButton"
+  },
+  {
+    "name": "form1[0].#pageSet[0].Page1[0].PrintButton1[0]",
+    "type": "PDFButton"
+  },
+  {
+    "name": "form1[0].#pageSet[0].Page2[0].ResetButton1[0]",
+    "type": "PDFButton"
+  },
+  {
+    "name": "form1[0].#pageSet[0].Page2[0].PrintButton1[0]",
+    "type": "PDFButton"
+  },
+  {
+    "name": "form1[0].PAGE1[0].HOMEADDR[0]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "form1[0].PAGE1[0].JUDDIST[0]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "form1[0].PAGE1[0].COURT[0]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "form1[0].PAGE1[0].DOB[0]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "form1[0].PAGE1[0].SEX[0]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "form1[0].PAGE1[0].RACE[0]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "form1[0].PAGE1[0].MAILADDR[0]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "form1[0].PAGE1[0].MAILTOWN[0]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "form1[0].PAGE1[0].MAILSTATE[0]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "form1[0].PAGE1[0].MAILZIP[0]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "form1[0].PAGE1[0].SAMEAS[0]",
+    "type": "PDFCheckBox"
+  },
+  {
+    "name": "form1[0].PAGE1[0].HOMETOWN[0]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "form1[0].PAGE1[0].HOMESTATE[0]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "form1[0].PAGE1[0].HOMEZIP[0]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "form1[0].PAGE1[0].WORKADDR[0]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "form1[0].PAGE1[0].WORKTOWN[0]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "form1[0].PAGE1[0].WORKSTATE[0]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "form1[0].PAGE1[0].WORKZIP[0]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "form1[0].PAGE1[0].RESPDOB[0]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "form1[0].PAGE1[0].RESPSEX[0]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "form1[0].PAGE1[0].RESPRACE[0]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "form1[0].PAGE1[0].RESPADDR[0]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "form1[0].PAGE1[0].RESPTOWN[0]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "form1[0].PAGE1[0].RESPSTATE[0]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "form1[0].PAGE1[0].RESPZIP[0]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "form1[0].PAGE1[0].RESPPHONE[0]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "form1[0].PAGE1[0].RESPHEIGHT[0]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "form1[0].PAGE1[0].SPOUSE[0]",
+    "type": "PDFCheckBox"
+  },
+  {
+    "name": "form1[0].PAGE1[0].FORMERSPOUSE[0]",
+    "type": "PDFCheckBox"
+  },
+  {
+    "name": "form1[0].PAGE1[0].PARENT[0]",
+    "type": "PDFCheckBox"
+  },
+  {
+    "name": "form1[0].PAGE1[0].MYPARENT[0]",
+    "type": "PDFCheckBox"
+  },
+  {
+    "name": "form1[0].PAGE1[0].MYCHILD[0]",
+    "type": "PDFCheckBox"
+  },
+  {
+    "name": "form1[0].PAGE1[0]._18OROVER[0]",
+    "type": "PDFCheckBox"
+  },
+  {
+    "name": "form1[0].PAGE1[0]._16OROVER[0]",
+    "type": "PDFCheckBox"
+  },
+  {
+    "name": "form1[0].PAGE1[0].CARETAKER[0]",
+    "type": "PDFCheckBox"
+  },
+  {
+    "name": "form1[0].PAGE1[0].DATING[0]",
+    "type": "PDFCheckBox"
+  },
+  {
+    "name": "form1[0].PAGE1[0].COHABITED[0]",
+    "type": "PDFCheckBox"
+  },
+  {
+    "name": "form1[0].PAGE1[0].PROTECTIVEORDER[0]",
+    "type": "PDFCheckBox"
+  },
+  {
+    "name": "form1[0].PAGE1[0].RODOCKETNO[0]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "form1[0].PAGE1[0].ROCOURT[0]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "form1[0].PAGE1[0].DISSOLUTION[0]",
+    "type": "PDFCheckBox"
+  },
+  {
+    "name": "form1[0].PAGE1[0].DISSDOCKETNO[0]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "form1[0].PAGE1[0].DISSCOURT[0]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "form1[0].PAGE1[0].SPOUSE[1]",
+    "type": "PDFCheckBox"
+  },
+  {
+    "name": "form1[0].PAGE1[0].SPOUSE[2]",
+    "type": "PDFCheckBox"
+  },
+  {
+    "name": "form1[0].PAGE1[0].AMMUNITION[0]",
+    "type": "PDFCheckBox"
+  },
+  {
+    "name": "form1[0].PAGE1[0].AMMUNITION[1]",
+    "type": "PDFCheckBox"
+  },
+  {
+    "name": "form1[0].PAGE1[0].AMMUNITION[2]",
+    "type": "PDFCheckBox"
+  },
+  {
+    "name": "form1[0].PAGE1[0].PISTOL[0]",
+    "type": "PDFCheckBox"
+  },
+  {
+    "name": "form1[0].PAGE1[0].PISTOL[1]",
+    "type": "PDFCheckBox"
+  },
+  {
+    "name": "form1[0].PAGE1[0].PISTOL[2]",
+    "type": "PDFCheckBox"
+  },
+  {
+    "name": "form1[0].PAGE1[0].FIREARMS[0]",
+    "type": "PDFCheckBox"
+  },
+  {
+    "name": "form1[0].PAGE1[0].FIREARMS[1]",
+    "type": "PDFCheckBox"
+  },
+  {
+    "name": "form1[0].PAGE1[0].FIREARMS[2]",
+    "type": "PDFCheckBox"
+  },
+  {
+    "name": "form1[0].PAGE1[0].ELIGCERT[0]",
+    "type": "PDFCheckBox"
+  },
+  {
+    "name": "form1[0].PAGE1[0].ELIGCERT[1]",
+    "type": "PDFCheckBox"
+  },
+  {
+    "name": "form1[0].PAGE1[0].ELIGCERT[2]",
+    "type": "PDFCheckBox"
+  },
+  {
+    "name": "form1[0].PAGE2[0].CONDITIONS[0]",
+    "type": "PDFCheckBox"
+  },
+  {
+    "name": "form1[0].PAGE2[0].CT01[0]",
+    "type": "PDFCheckBox"
+  },
+  {
+    "name": "form1[0].PAGE2[0].CT03[0]",
+    "type": "PDFCheckBox"
+  },
+  {
+    "name": "form1[0].PAGE2[0].CT05[0]",
+    "type": "PDFCheckBox"
+  },
+  {
+    "name": "form1[0].PAGE2[0].CT14[0]",
+    "type": "PDFCheckBox"
+  },
+  {
+    "name": "form1[0].PAGE2[0].CT16[0]",
+    "type": "PDFCheckBox"
+  },
+  {
+    "name": "form1[0].PAGE2[0].CT19[0]",
+    "type": "PDFCheckBox"
+  },
+  {
+    "name": "form1[0].PAGE2[0].CT31[0]",
+    "type": "PDFCheckBox"
+  },
+  {
+    "name": "form1[0].PAGE2[0].TEMPCUSTODY[0]",
+    "type": "PDFCheckBox"
+  },
+  {
+    "name": "form1[0].PAGE2[0].CT20[0]",
+    "type": "PDFCheckBox"
+  },
+  {
+    "name": "form1[0].PAGE2[0].TEMPMINORS[0].TEMPCHILD[0]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "form1[0].PAGE2[0].TEMPMINORS[0].TEMPSEX[0]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "form1[0].PAGE2[0].TEMPMINORS[0].TEMPDATE[0]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "form1[0].PAGE2[0].TEMPMINORS[0].TEMPCHILD[1]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "form1[0].PAGE2[0].TEMPMINORS[0].TEMPSEX[1]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "form1[0].PAGE2[0].TEMPMINORS[0].TEMPDATE[1]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "form1[0].PAGE2[0].TEMPMINORS[0].TEMPCHILD[2]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "form1[0].PAGE2[0].TEMPMINORS[0].TEMPSEX[2]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "form1[0].PAGE2[0].TEMPMINORS[0].TEMPDATE[2]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "form1[0].PAGE2[0].TEMPCHILD[0]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "form1[0].PAGE2[0].TEMPSEX[0]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "form1[0].PAGE2[0].TEMPDATE[0]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "form1[0].PAGE2[0].TEMPCHILD[1]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "form1[0].PAGE2[0].TEMPSEX[1]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "form1[0].PAGE2[0].TEMPDATE[1]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "form1[0].PAGE2[0].TEMPCHILD[2]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "form1[0].PAGE2[0].TEMPSEX[2]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "form1[0].PAGE2[0].TEMPDATE[2]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "form1[0].PAGE2[0].CT21[0]",
+    "type": "PDFCheckBox"
+  },
+  {
+    "name": "form1[0].PAGE2[0].VISITATION[0]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "form1[0].PAGE2[0].CT22[0]",
+    "type": "PDFCheckBox"
+  },
+  {
+    "name": "form1[0].PAGE2[0].COURTORDER[0]",
+    "type": "PDFCheckBox"
+  },
+  {
+    "name": "form1[0].PAGE2[0].RESTORDER[0]",
+    "type": "PDFCheckBox"
+  },
+  {
+    "name": "form1[0].PAGE2[0].COURTORDER[1]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "form1[0].PAGE2[0].EXPARTE[0]",
+    "type": "PDFCheckBox"
+  },
+  {
+    "name": "form1[0].PAGE2[0].ORDERPROTECT[0].MINORCHILD[0]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "form1[0].PAGE2[0].ORDERPROTECT[0].MINORSEX[0]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "form1[0].PAGE2[0].ORDERPROTECT[0].MINORDOB[0]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "form1[0].PAGE2[0].ORDERPROTECT[0].MINORCHILD[1]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "form1[0].PAGE2[0].ORDERPROTECT[0].MINORSEX[1]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "form1[0].PAGE2[0].ORDERPROTECT[0].MINORDOB[1]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "form1[0].PAGE2[0].ORDERPROTECT[0].MINORCHILD[2]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "form1[0].PAGE2[0].ORDERPROTECT[0].MINORSEX[2]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "form1[0].PAGE2[0].ORDERPROTECT[0].MINORDOB[2]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "form1[0].PAGE2[0].MINORCHILD[0]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "form1[0].PAGE2[0].MINORSEX[0]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "form1[0].PAGE2[0].MINORDOB[0]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "form1[0].PAGE2[0].MINORCHILD[1]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "form1[0].PAGE2[0].MINORSEX[1]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "form1[0].PAGE2[0].MINORDOB[1]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "form1[0].PAGE2[0].MINORCHILD[2]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "form1[0].PAGE2[0].MINORSEX[2]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "form1[0].PAGE2[0].MINORDOB[2]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "form1[0].PAGE2[0].SCHOOL[0]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "form1[0].PAGE2[0].SCHOOLFAX[0]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "form1[0].PAGE2[0].SCHOOLADDR[0]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "form1[0].PAGE2[0].SCHOOLTOWN[0]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "form1[0].PAGE2[0].SCHOOLSTATE[0]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "form1[0].PAGE2[0].NAME[0]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "form1[0].PAGE2[0].CT15[0]",
+    "type": "PDFCheckBox"
+  },
+  {
+    "name": "form1[0].PAGE2[0].DATESIGN[0]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "form1[0].PAGE2[0].NAMESIGN[0]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "form1[0].PAGE2[0].RESTORDER[1]",
+    "type": "PDFCheckBox"
+  },
+  {
+    "name": "form1[0].PAGE2[0].SCHOOL[1]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "form1[0].PAGE2[0].SCHOOLFAX[1]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "form1[0].PAGE2[0].SCHOOLADDR[1]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "form1[0].PAGE2[0].SCHOOLTOWN[1]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "form1[0].PAGE2[0].SCHOOLSTATE[1]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "form1[0].PAGE2[0].NAME[1]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "NAMEAPP[0]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "DOCKETNO[0]",
+    "type": "PDFTextField"
+  },
+  {
+    "name": "RESPNAME[0]",
+    "type": "PDFTextField"
+  }
+]
